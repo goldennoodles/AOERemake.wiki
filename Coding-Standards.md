@@ -44,8 +44,7 @@ public void MyFunction()
 {
     int myInt;
     float myFloat; //some extra info
-    if (condition)
-    {
+    if (condition) {
         int anotherInt;
         …
     }
@@ -56,11 +55,9 @@ Use local variables to create a reference to complex object naming. This increas
 ```
 Bullet bullet;
 int l = towers.length;
-for(var i : uint = 0; i < l ; i++)
-{
+for(var i : uint = 0; i < l ; i++) {
     bullet = gameTower[i].bullet[j];
-    if(bullet.x > stageWidth || bullet.y > stageHeight )
-    {
+    if(bullet.x > stageWidth || bullet.y > stageHeight ) {
         DoStuff();
     }
 }
@@ -69,40 +66,30 @@ for(var i : uint = 0; i < l ; i++)
 ### if, if-else, if-else-if-else statements
 The if, if-else, has the following form.
 ```
-if (condition)
-{
+if (condition) {
     statements;
 }
 ```
 ```
-if (condition)
-{
+if (condition) {
     statements;
-}
-else
-{
+} else {
     statements;
 }
 ```
 ```
-if (condition)
-{
+if (condition) {
     statements;
-}
-else if (condition)
-{
+} else if (condition) {
     statements;
-}
-else if (condition)
-{
+} else if (condition) {
     statements;
 }
 ```
 ### for statements
 For statements have the following form
 ```
-for (initialization; condition; update)
-{
+for (initialization; condition; update) {
     statements;
 }
 ```
@@ -137,7 +124,7 @@ We want to reduce the amount of time we spend configuring changes therefore you 
 ```
 private GameObject hello;
 
-private void Start(){
+private void Start() {
 
     // For Scripts And GameObjects with Assigned Scripts.
     hello = FindObjectOfType<T>();
